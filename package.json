@@ -1,0 +1,18 @@
+{
+  "name": "com.rajunior.editor-tools",
+  "version": "1.0.0",
+  "displayName": "Editor Tools",
+  "description": "Editor helpers for Unity workflows, starting with Blender-like Scene View navigation.",
+  "unity": "6000.0",
+  "keywords": [
+    "editor",
+    "tools",
+    "scene-view",
+    "navigation",
+    "blender"
+  ],
+  "author": {
+    "name": "rajunior"
+  },
+  "dependencies": {}
+}
